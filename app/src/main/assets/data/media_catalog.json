@@ -1,0 +1,249 @@
+[
+  {
+    "id": "ferhunde_glass",
+    "type": "GIF",
+    "localPath": "gifs/ferhunde_glass.gif",
+    "sourcePage": "https://tenor.com/view/deniz-%C3%A7ak%C4%B1r-ferhunde-yaprak-d%C3%B6k%C3%BCm%C3%BC-gif-5048748710659787124",
+    "verifiedLocal": false
+  },
+  {
+    "id": "hayriye_shock",
+    "type": "GIF",
+    "localPath": "gifs/hayriye_shock.gif",
+    "sourcePage": "https://tenor.com/view/yaprak-d%C3%B6k%C3%BCm%C3%BC-hayriye-ali-r%C4%B1za-ferhunde-g%C3%BCven-hokna-gif-25997497",
+    "verifiedLocal": false
+  },
+  {
+    "id": "hayriye_stare",
+    "type": "GIF",
+    "localPath": "gifs/hayriye_stare.gif",
+    "sourcePage": "https://tenor.com/view/yaprak-d%C3%B6k%C3%BCm%C3%BC-hayriye-ali-r%C4%B1za-ferhunde-g%C3%BCven-hokna-gif-25997499",
+    "verifiedLocal": false
+  },
+  {
+    "id": "ali_angry",
+    "type": "GIF",
+    "localPath": "gifs/ali_angry.gif",
+    "sourcePage": "https://tenor.com/view/yaprak-d%C3%B6k%C3%BCm%C3%BCali-r%C4%B1za-ali-r%C4%B1za-tekin-yaprak-d%C3%B6k%C3%BCm%C3%BCay%C5%9Fe-ali-r%C4%B1za-angry-angry-gif-16138580",
+    "verifiedLocal": false
+  },
+  {
+    "id": "fikret_cevriye",
+    "type": "GIF",
+    "localPath": "gifs/fikret_cevriye.gif",
+    "sourcePage": "https://tenor.com/view/yaprak-d%C3%B6k%C3%BCm%C3%BC-yaprak-d%C3%B6k%C3%BCm%C3%BCfikret-yaprak-d%C3%B6k%C3%BCm%C3%BCcevriye-cevriye-fikret-cevriye-gif-16138577",
+    "verifiedLocal": false
+  },
+  {
+    "id": "hayriye_gossip",
+    "type": "GIF",
+    "localPath": "gifs/hayriye_gossip.gif",
+    "sourcePage": "https://tenor.com/view/hayriye-yaprak-d%C3%B6k%C3%BCm%C3%BC-dedikodu-gossip-bak-bak-gif-25185910",
+    "verifiedLocal": false
+  },
+  {
+    "id": "ali_dance",
+    "type": "GIF",
+    "localPath": "gifs/ali_dance.gif",
+    "sourcePage": "https://tenor.com/view/yaprak-d%C3%B6k%C3%BCm%C3%BC-dans-tango-ali-r%C4%B1za-hayriye-gif-25119438",
+    "verifiedLocal": false
+  },
+  {
+    "id": "ferhunde_sad",
+    "type": "GIF",
+    "localPath": "gifs/ferhunde_sad.gif",
+    "sourcePage": "https://tenor.com/view/yaprakdokumu-turkey-sad-ferhunde-ferhundetekin-gif-19889727",
+    "verifiedLocal": false
+  },
+  {
+    "id": "pembe_gorkem",
+    "type": "GIF",
+    "localPath": "gifs/pembe_gorkem.gif",
+    "sourcePage": "https://tenor.com/view/k%C4%B1z%C4%B1lc%C4%B1k-%C5%9Ferbeti-pembe-g%C3%B6rkem-tokat-slap-gif-4775010997034509525",
+    "verifiedLocal": false
+  },
+  {
+    "id": "nursema_queen",
+    "type": "GIF",
+    "localPath": "gifs/nursema_queen.gif",
+    "sourcePage": "https://tenor.com/view/nursema-k%C4%B1z%C4%B1lc%C4%B1k-%C5%9Ferbeti-queen-gif-18328432606861646971",
+    "verifiedLocal": false
+  },
+  {
+    "id": "nilay",
+    "type": "GIF",
+    "localPath": "gifs/nilay.gif",
+    "sourcePage": "https://tenor.com/view/k%C4%B1z%C4%B1lc%C4%B1k-%C5%9Ferbeti-nilay-gif-2622050557017640619",
+    "verifiedLocal": false
+  },
+  {
+    "id": "omer_tired",
+    "type": "GIF",
+    "localPath": "gifs/omer_tired.gif",
+    "sourcePage": "https://tenor.com/view/b%C4%B1kt%C4%B1m-yeter-eyvah-s%C4%B1k%C4%B1ld%C4%B1m-%C3%B6mer-gif-16949815076677444268",
+    "verifiedLocal": false
+  },
+  {
+    "id": "ali_replik",
+    "type": "AUDIO",
+    "localPath": "audio/ali_replik.mp3",
+    "sourcePage": "https://www.youtube.com/watch?v=3j97mwttyrw",
+    "verifiedLocal": true,
+    "role": "SPEECH"
+  },
+  {
+    "id": "ferhunde_replik",
+    "type": "AUDIO",
+    "localPath": "audio/ferhunde_replik.mp3",
+    "sourcePage": "https://www.youtube.com/watch?v=L_XZZXkj4MY",
+    "verifiedLocal": true,
+    "role": "SPEECH"
+  },
+  {
+    "id": "cevriye_replik",
+    "type": "AUDIO",
+    "localPath": "audio/cevriye_replik.mp3",
+    "sourcePage": "https://www.youtube.com/watch?v=AC3WgnmlWt0",
+    "verifiedLocal": true,
+    "role": "SPEECH"
+  },
+  {
+    "id": "fatih_replik",
+    "type": "AUDIO",
+    "localPath": "audio/fatih_replik.mp3",
+    "sourcePage": "https://www.showtv.com.tr/dizi/sahne/kizilcik-serbeti-fatihten-dogayi-sasirtan-tepki/108323",
+    "verifiedLocal": true,
+    "role": "SPEECH"
+  },
+  {
+    "id": "correct",
+    "type": "AUDIO",
+    "localPath": "audio/correct.mp3",
+    "verifiedLocal": true,
+    "volume": 0.7,
+    "endMs": 1050
+  },
+  {
+    "id": "incorrect",
+    "type": "AUDIO",
+    "localPath": "audio/incorrect.mp3",
+    "verifiedLocal": true,
+    "volume": 0.18
+  },
+  {
+    "id": "notification",
+    "type": "AUDIO",
+    "localPath": "audio/notification.mp3",
+    "verifiedLocal": true,
+    "endMs": 1600
+  },
+  {
+    "id": "vine_boom",
+    "type": "AUDIO",
+    "localPath": "audio/vine_boom.mp3",
+    "verifiedLocal": true,
+    "volume": 0.35
+  },
+  {
+    "id": "var_whistle",
+    "type": "AUDIO",
+    "localPath": "audio/var_whistle.mp3",
+    "verifiedLocal": true,
+    "volume": 0.5,
+    "endMs": 1180
+  },
+  {
+    "id": "tv_static",
+    "type": "AUDIO",
+    "localPath": "audio/tv_static.mp3",
+    "verifiedLocal": true,
+    "endMs": 1000
+  },
+  {
+    "id": "cash_register",
+    "type": "AUDIO",
+    "localPath": "audio/cash_register.mp3",
+    "verifiedLocal": true
+  },
+  {
+    "id": "error",
+    "type": "AUDIO",
+    "localPath": "audio/error.mp3",
+    "verifiedLocal": true,
+    "volume": 0.5,
+    "startMs": 530
+  },
+  {
+    "id": "tada",
+    "type": "AUDIO",
+    "localPath": "audio/tada.mp3",
+    "verifiedLocal": true,
+    "volume": 0.75,
+    "startMs": 390,
+    "endMs": 4550
+  },
+  {
+    "id": "intro",
+    "type": "AUDIO",
+    "localPath": "audio/intro.mp3",
+    "verifiedLocal": false,
+    "role": "MUSIC",
+    "volume": 0.55
+  },
+  {
+    "id": "suspense",
+    "type": "AUDIO",
+    "localPath": "audio/suspense.mp3",
+    "verifiedLocal": false,
+    "role": "MUSIC",
+    "volume": 0.23
+  },
+  {
+    "id": "heartbeat",
+    "type": "AUDIO",
+    "localPath": "audio/heartbeat.mp3",
+    "verifiedLocal": false,
+    "role": "MUSIC",
+    "volume": 0.55
+  },
+  {
+    "id": "romantic",
+    "type": "AUDIO",
+    "localPath": "audio/romantic.mp3",
+    "verifiedLocal": false,
+    "role": "MUSIC",
+    "volume": 0.55
+  },
+  {
+    "id": "credits",
+    "type": "AUDIO",
+    "localPath": "audio/credits.mp3",
+    "verifiedLocal": false,
+    "role": "MUSIC",
+    "volume": 0.55
+  },
+  {
+    "id": "dramatic",
+    "type": "AUDIO",
+    "localPath": "audio/dramatic.mp3",
+    "verifiedLocal": false,
+    "role": "EFFECT",
+    "volume": 0.55
+  },
+  {
+    "id": "breaking_news",
+    "type": "AUDIO",
+    "localPath": "audio/breaking_news.mp3",
+    "verifiedLocal": false,
+    "role": "EFFECT",
+    "volume": 0.55
+  },
+  {
+    "id": "applause",
+    "type": "AUDIO",
+    "localPath": "audio/applause.mp3",
+    "verifiedLocal": false,
+    "role": "EFFECT",
+    "volume": 0.55
+  }
+]

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Entrika101Theme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#141218</item>
+        <item name="android:colorAccent">#D4B67D</item>
+    </style>
+</resources>
