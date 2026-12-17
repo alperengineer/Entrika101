@@ -1,0 +1,31 @@
+{
+  "title": "Entrika 101",
+  "subtitle": "İki dizi, sıfır huzur.",
+  "factPoints": 10,
+  "varWrongBonus": 5,
+  "achievementBonus": 15,
+  "adminBonus": 50,
+  "playerName": "Kevser",
+  "adminName": "Alperen",
+  "soundEnabledByDefault": false,
+  "rewardAlways": true,
+  "rewardMessage": "Ödülün dijital ortamda teslim edilemiyor. Lütfen yanındaki yetkili kişiye başvur.",
+  "finalNote": "Uygulamadaki bütün hataları düzelttim. Adminin tarafsızlık sorununu çözemedim. :)",
+  "credits": "Yönetmen, senarist, yazılımcı ve torpilci admin: Yanındaki kişi.",
+  "narrator": {
+    "7": "{player}, beşinci bölümde ekran görüntüsünü {q5} paylaştı. Şimdi sır saklama sırası sende.",
+    "8": "Meclise “{q6}” önerisini sen verdin. Tutanakları sakladık.",
+    "10": "{player}, ilk bölümdeki cevabını hatırlıyor musun? “{q1}” ile başladık, şimdi senaristin koltuğundasın."
+  },
+  "producerNote": "{player}, bu sezonun en güzel sahnesi, senin güldüğün o an. İkinci sezon için bir kahve sahnesi yazdım. İstersen başrol yine senin.",
+  "creditLines": [
+    "Başrolde",
+    "{player}",
+    "Yapımcı ve torpilci admin",
+    "{admin}",
+    "Senaryoya itiraz edenler",
+    "Tekin ve Ünal aileleri",
+    "Özel teşekkür",
+    "Bu sezonu oynayan tek kişiye"
+  ]
+}

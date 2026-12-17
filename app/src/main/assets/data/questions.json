@@ -10,7 +10,7 @@
         "id": "A",
         "text": "Bir düğünde",
         "reaction": {
-          "message": "Bir düğünle başlayıp beş ailenin dağılması... aslında mantıklı.",
+          "message": "O düğünde Hayriye Hanım da olsa Ferhunde’yi kapıdan çevirirdi.",
           "mediaId": "hayriye_shock"
         }
       },
@@ -18,7 +18,7 @@
         "id": "B",
         "text": "Bankada",
         "reaction": {
-          "message": "Bankacılık sektörünün Türk halkına verdiği en büyük zarar.",
+          "message": "Ah Şevket, keşke o gün izin alsaydın.",
           "mediaId": "ferhunde_glass"
         }
       },
@@ -26,7 +26,7 @@
         "id": "C",
         "text": "Bir vapur yolculuğunda",
         "reaction": {
-          "message": "İstanbul romantizmi dedik, senaryodan Oğuz çıktı.",
+          "message": "Vapurda tanışsalar Şevket’e “Bir sonraki iskelede in!” diye bağırırdım.",
           "mediaId": "ali_angry"
         }
       },
@@ -34,7 +34,7 @@
         "id": "D",
         "text": "Bir aile yemeğinde",
         "reaction": {
-          "message": "Daha ilk tanışmada Ali Rıza Bey’i olaya dahil ettin.",
+          "message": "Hayriye Hanım daha çorbayı koymadan “Bu kız kim şimdi?” diye sorardı.",
           "mediaId": "hayriye_stare"
         }
       }
@@ -53,7 +53,7 @@
         "id": "A",
         "text": "Tahsin",
         "reaction": {
-          "message": "Cevriye Hanım bu ilişkiye de müdahale etti.",
+          "message": "Tahsin mi? Cevriye Hanım duymasın, şimdi bir de bunu açıklayacağız.",
           "mediaId": "fikret_cevriye"
         }
       },
@@ -61,7 +61,7 @@
         "id": "B",
         "text": "Şevket",
         "reaction": {
-          "message": "Şevket’in kendi dertlerine ilaç bulduğunu görmedik henüz.",
+          "message": "Şevket annesine “Anne” deyince bile benim içime bir sıkıntı çöküyor.",
           "mediaId": "hayriye_shock"
         }
       },
@@ -69,7 +69,7 @@
         "id": "C",
         "text": "Ali Rıza Bey",
         "reaction": {
-          "message": "Ali Rıza Bey’in rizz dönemini bilen gerçek izleyicilerdendir.",
+          "message": "Ali Rıza Bey’in de böyle tatlı tatlı konuştuğu günler vardı, hatırladın mı?",
           "mediaId": "ali_dance"
         }
       },
@@ -77,7 +77,7 @@
         "id": "D",
         "text": "Oğuz",
         "reaction": {
-          "message": "Hayriye Hanım’ı Oğuz’la shipleyen ilk insansın.",
+          "message": "Oğuz mu dedin sen? Bir dakika, çayımı yutayım.",
           "mediaId": "ali_angry"
         }
       }
@@ -98,7 +98,7 @@
         "id": "A",
         "text": "Avukat",
         "reaction": {
-          "message": "Ünal ailesinde çalışsa mesai kavramını unutmuştu.",
+          "message": "Avukat olsa ilk iş Fatih’e “Sen artık konuşma” derdi herhalde.",
           "mediaId": "nilay"
         }
       },
@@ -106,7 +106,7 @@
         "id": "B",
         "text": "Psikolog",
         "reaction": {
-          "message": "Kendi çevresini danışan alsa ekonomik bağımsızlığını ilan ederdi.",
+          "message": "O evde bir psikolog lazım, orası kesin.",
           "mediaId": "omer_tired"
         }
       },
@@ -114,7 +114,7 @@
         "id": "C",
         "text": "Üniversite profesörü",
         "reaction": {
-          "message": "Her aile yemeğinde zaten sempozyum düzenliyor.",
+          "message": "Ders anlatır gibi konuşuyor ya, ben de bir an düşündüm.",
           "mediaId": "pembe_gorkem"
         }
       },
@@ -122,7 +122,7 @@
         "id": "D",
         "text": "Lise müdürü",
         "reaction": {
-          "message": "Kıvılcım hocam sözlüne 100 girdi.",
+          "message": "Tabii ki müdür hanım. O bakışı görünce insanın gömleğini pantolonuna sokası geliyor.",
           "mediaId": "nursema_queen"
         }
       }
@@ -143,7 +143,7 @@
         "id": "A",
         "text": "Bursa",
         "reaction": {
-          "message": "Kadın İstanbul’dan kaçıyor, sen şehirlerarası tur düzenledin.",
+          "message": "Bursa’ya gitseydi belki bir İskender yer, biraz keyfi yerine gelirdi.",
           "mediaId": "hayriye_stare"
         }
       },
@@ -151,7 +151,7 @@
         "id": "B",
         "text": "Adapazarı",
         "reaction": {
-          "message": "İstanbul’daki kaostan kaçıp Cevriye Hanım’a yakalanmak...",
+          "message": "Adapazarı’na kadar gittik, kapıyı Cevriye Hanım açtı. Ah be Fikret…",
           "mediaId": "fikret_cevriye"
         }
       },
@@ -159,7 +159,7 @@
         "id": "C",
         "text": "Eskişehir",
         "reaction": {
-          "message": "Fikret Anadolu Üniversitesi’nde yeni hayatına başladı.",
+          "message": "Fikret’i Porsuk kenarında tek başına çay içerken düşündüm de… Keşke.",
           "mediaId": "ferhunde_sad"
         }
       },
@@ -167,7 +167,7 @@
         "id": "D",
         "text": "Ankara",
         "reaction": {
-          "message": "Fikret bütün aileyi CİMER’e şikâyet etmeye gidiyor.",
+          "message": "Ankara’ya niye gidiyor Fikret, babasının tayinini mi isteyecek?",
           "mediaId": "ali_angry"
         }
       }
@@ -188,7 +188,7 @@
         "id": "A",
         "text": "Ferhunde",
         "reaction": {
-          "message": "Ferhunde yanlışlıkla atmaz. Saatini kurup atar.",
+          "message": "Ferhunde önce “Herkes burada mı?” diye bir yoklar, sonra atar.",
           "mediaId": "ferhunde_glass"
         }
       },
@@ -196,7 +196,7 @@
         "id": "B",
         "text": "Hayriye Hanım",
         "reaction": {
-          "message": "Özelden atacağı şeyi gruba atıp telefonu kapattı.",
+          "message": "“Kızım, bunu bir tek sen görüyorsun, değil mi?” Anne, gruba attın!",
           "mediaId": "hayriye_gossip"
         }
       },
@@ -204,7 +204,7 @@
         "id": "C",
         "text": "Leyla",
         "reaction": {
-          "message": "SS’in sağ üst köşesinde Oğuz’un adı görünüyor.",
+          "message": "Leyla tam silecekken altta o yazı çıkar… “Necla yazıyor…”",
           "mediaId": "hayriye_shock"
         }
       },
@@ -212,7 +212,7 @@
         "id": "D",
         "text": "Cevriye Hanım",
         "reaction": {
-          "message": "Kadın grupta bile değil ama bütün yazışmalardan haberdar.",
+          "message": "Cevriye Hanım’ı gruba kim ekledi? Önce onu bir bulalım.",
           "mediaId": "fikret_cevriye"
         }
       }
@@ -234,7 +234,7 @@
         "id": "A",
         "text": "Pembe’nin toplantıyı yönetmesi",
         "reaction": {
-          "message": "Pembe 1, demokrasi 0.",
+          "message": "Pembe “Anlaştık o zaman” der. Kimin neye evet dediği hâlâ meçhul.",
           "mediaId": "pembe_gorkem"
         }
       },
@@ -242,7 +242,7 @@
         "id": "B",
         "text": "Kıvılcım’ın sunum hazırlaması",
         "reaction": {
-          "message": "Kıvılcım hocam HDMI kablosunu getirmiş, geçmiş olsun.",
+          "message": "Kıvılcım daha “İlk olarak…” derken Pembe tatlıları getirir.",
           "mediaId": "nilay"
         }
       },
@@ -250,7 +250,7 @@
         "id": "C",
         "text": "Fatih’in susması",
         "reaction": {
-          "message": "Türk televizyon tarihinde alınan ilk mantıklı önlem.",
+          "message": "Bir akşam da deneyelim şunu. Bakalım yemek sıcakken bitecek mi?",
           "mediaId": "nursema_queen"
         }
       },
@@ -258,7 +258,7 @@
         "id": "D",
         "text": "Dizinin yayından kaldırılması",
         "reaction": {
-          "message": "Sorunu kökünden çözdün ama yapım şirketi itiraz ediyor.",
+          "message": "Sen bayağı dolmuşsun bunlara. Peki biz şimdi ne izleyeceğiz?",
           "mediaId": "omer_tired"
         }
       }
@@ -278,7 +278,7 @@
         "id": "A",
         "text": "Bütün detayları öğrenirim",
         "reaction": {
-          "message": "Ferhunde’nin ücretsiz staj programına kabul edildin.",
+          "message": "İçimden “Sakın sorma” diyorum. Ağzımdan “Ee, sonra ne oldu?” çıkıyor.",
           "mediaId": "ferhunde_glass"
         }
       },
@@ -286,7 +286,7 @@
         "id": "B",
         "text": "Fikret’i ararım",
         "reaction": {
-          "message": "Fikret’in telefonu kapalı. Kadın artık kendini düşünüyor.",
+          "message": "Fikret telefonu açar açmaz “Yine ne yaptı?” der. İsim vermene bile gerek yok.",
           "mediaId": "fikret_cevriye"
         }
       },
@@ -294,7 +294,7 @@
         "id": "C",
         "text": "Ses kaydını açarım",
         "reaction": {
-          "message": "Hanımefendi entrikaya hazırlıklı gelmiş. Saygı duyduk.",
+          "message": "Tam en önemli yere gelmişsiniz… “Depolama alanı dolu.”",
           "mediaId": "hayriye_gossip"
         }
       },
@@ -302,7 +302,7 @@
         "id": "D",
         "text": "İstanbul’u terk ederim",
         "reaction": {
-          "message": "Fikret de denedi, Adapazarı’nda Cevriye Hanım çıktı.",
+          "message": "Fikret de öyle yaptı. Adapazarı’na gitme de nereye gidersen git.",
           "mediaId": "ferhunde_sad"
         }
       }
@@ -325,7 +325,7 @@
         "id": "A",
         "text": "Aileleri tanıştırmamasını",
         "reaction": {
-          "message": "Türk dizi sektörünün gelir kaynağına darbe vurdun.",
+          "message": "İki taraf da “Bir çay içip kalkarız” dedi mi zaten geçmiş olsun.",
           "mediaId": "nilay"
         }
       },
@@ -333,7 +333,7 @@
         "id": "B",
         "text": "Fatih’ten tavsiye almamasını",
         "reaction": {
-          "message": "Kamu spotu olarak yayınlanması değerlendiriliyor.",
+          "message": "Hele bir de “Ben olsam…” diye başlarsa hiç dinlemeden kalk.",
           "mediaId": "nursema_queen"
         }
       },
@@ -341,7 +341,7 @@
         "id": "C",
         "text": "Senaristle iletişimini kesmesini",
         "reaction": {
-          "message": "Oyuncu kadrosu bu öneriyi destekliyor olabilir.",
+          "message": "Senaristi engelledik de Nilay’da numaran var mı?",
           "mediaId": "omer_tired"
         }
       },
@@ -349,7 +349,7 @@
         "id": "D",
         "text": "Dizinin dışından birini bulmasını",
         "reaction": {
-          "message": "Dizinin dışında uygun adaylar olduğu yönünde duyumlarımız var.",
+          "message": "Şöyle akşam eve gelip “Ne yiyelim?” diye soran biri. Çok mu şey istiyoruz?",
           "mediaId": "pembe_gorkem"
         }
       }
@@ -370,7 +370,7 @@
         "id": "A",
         "text": "Bir psikolog",
         "reaction": {
-          "message": "Psikoloğun da seans çıkışı psikoloğa ihtiyacı oldu.",
+          "message": "Psikolog ilk yarım saatte “Bir dakika, kim kiminle evliydi?” diye sorar.",
           "mediaId": "hayriye_stare"
         }
       },
@@ -378,7 +378,7 @@
         "id": "B",
         "text": "Bir avukat",
         "reaction": {
-          "message": "Avukat toplu dava dilekçesi hazırlıyor.",
+          "message": "İyi düşündün. Daha ayakkabıları çıkarmadan bir şey imzalatabilirler.",
           "mediaId": "ali_angry"
         }
       },
@@ -386,7 +386,7 @@
         "id": "C",
         "text": "Ferhunde’yi durdurabilecek birini",
         "reaction": {
-          "message": "Böyle bir insan henüz bilimsel olarak keşfedilemedi.",
+          "message": "Bulursan bana da haber ver. Fikret yıllardır o kişiyi arıyor.",
           "mediaId": "ferhunde_glass"
         }
       },
@@ -394,7 +394,7 @@
         "id": "D",
         "text": "Yanımda oturan kişiyi",
         "reaction": {
-          "message": "Admin bu görevi gönüllü olarak kabul etti.",
+          "message": "Ben mi? Tamam, gelirim. Ama kapıya yakın oturalım, olur mu?",
           "mediaId": "ali_dance"
         }
       }
@@ -414,7 +414,7 @@
         "id": "A",
         "text": "Fatih’in hatasını kabul etmesi",
         "reaction": {
-          "message": "Senarist bu fikri gerçekçi bulmadı.",
+          "message": "Fatih “Haklısın” dedi. Bekliyoruz… Arkasından “ama” gelmedi.",
           "mediaId": "nursema_queen"
         }
       },
@@ -422,7 +422,7 @@
         "id": "B",
         "text": "Aile yemeğinin huzurlu bitmesi",
         "reaction": {
-          "message": "Reyting kurulu müdahale etti.",
+          "message": "Herkes tatlısını yiyip evine mi gitti? Geri sar, kesin bir şey kaçırdık.",
           "mediaId": "pembe_gorkem"
         }
       },
@@ -430,7 +430,7 @@
         "id": "C",
         "text": "Herkesin kendi hayatıyla ilgilenmesi",
         "reaction": {
-          "message": "Dizinin yayın süresi 7 dakikaya düştü.",
+          "message": "Peki Nilay bütün gün ne yapacak?",
           "mediaId": "nilay"
         }
       },
@@ -438,7 +438,7 @@
         "id": "D",
         "text": "Bir bölüm boyunca kimsenin kavga etmemesi",
         "reaction": {
-          "message": "Yapımcı bu senaryoyu görünce projeyi iptal etti.",
+          "message": "Ben bir ara kumandayı elime alıp “Televizyonun sesi mi gitti?” derdim.",
           "mediaId": "omer_tired"
         }
       }

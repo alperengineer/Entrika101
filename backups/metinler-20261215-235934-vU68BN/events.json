@@ -1,0 +1,70 @@
+{
+  "TWITTER": {
+    "title": "#KıvılcımHocam",
+    "posts": [
+      "@kivilcimfc: kadın aile yemeğinde bile veli toplantısı yapıyor",
+      "@diziisleri: bu evde disiplin kuruluna sevk edilmeyen tek kişi kaldı mı",
+      "@yapimekibi: İlk bölümde “{q1}” dedin. Arşivimiz sandığından kuvvetli."
+    ],
+    "optionalAudioId": "notification",
+    "variants": {
+      "A": "@dizihukuku: Kıvılcım avukatsa ilk duruşma aile sofrasında.",
+      "B": "@terapikoltuğu: Psikolog mu? Bu kadroyla seans sabaha kadar sürer.",
+      "C": "@kampusteyiz: Profesör Kıvılcım’ın ilk dersi Aile İçi Krizler 101.",
+      "D": "@okulzili: Müdür hanım yoklama aldı. Ünal ailesi yine geç kaldı."
+    }
+  },
+  "VAR": {
+    "correct": "İtirazlara rağmen cevap doğru.",
+    "wrong": "Cevap yanlış, adminin objektif olmadığı tespit edildi. +5 bonus.",
+    "optionalAudioId": "var_whistle"
+  },
+  "BREAKING_NEWS": {
+    "title": "TEKİN HABER",
+    "message": "WhatsApp grubunda 186 okunmamış mesaj. Ali Rıza Bey gruptan ayrıldı.",
+    "optionalAudioId": "notification"
+  },
+  "AD_BREAK": {
+    "title": "FERHUNDOL",
+    "message": "Entrikaya karşı etkisiz. Tamamen hayalî reklam parodisi.",
+    "skipLabel": "Reklamı geç, aile dağılıyor.",
+    "optionalAudioId": "tv_static"
+  },
+  "FAMILY_COUNCIL": {
+    "title": "Olağanüstü aile meclisi",
+    "message": "Herkes konuştu. Kimse kimseyi dinlemedi. Karar alınamadı.",
+    "optionalAudioId": "notification"
+  },
+  "CALLBACK": {
+    "ifQ5A": "Beşinci bölümden beri Ferhunde ile bir yakınlık var. Yapım ekibi tedirgin.",
+    "default": "Arşivler incelendi. Entrika riski yüksek.",
+    "optionalAudioId": "tv_static"
+  },
+  "ACHIEVEMENT": {
+    "title": "Ferhunde’ye Karşı Savunma Sanatları",
+    "message": "Bu sertifikanın YÖK denkliği bulunmamaktadır.",
+    "optionalAudioId": "tada"
+  },
+  "BONUS": {
+    "points": 15,
+    "optionalAudioId": "cash_register"
+  },
+  "ADMIN_BONUS": {
+    "points": 50,
+    "message": "Yapım ekibi: Gerekçe nedir? Admin: Belirtmek istemiyorum.",
+    "optionalAudioId": "cash_register",
+    "context": "{admin} imzalı • {player} için"
+  },
+  "PERSONAL_CALLBACK": {
+    "ifQ9D": "Yapım ekibi: Admin neden bu kadar mutlu?",
+    "default": "Yapım ekibi hayatta kalma planını onayladı.",
+    "optionalAudioId": "notification",
+    "context": "Bölüm 09  •  {player} için özel kayıt\nYanına aldığın kişi — {q9}"
+  },
+  "SCRIPT_OVERRIDE": {
+    "title": "Senaryo motoru",
+    "message": "Admin tarafsızlığını kaybetti. Alternatif final yükleniyor.",
+    "optionalAudioId": "error",
+    "context": "Senarist istifa etti. {admin} son sayfayı kendi el yazısıyla değiştirmiş."
+  }
+}
