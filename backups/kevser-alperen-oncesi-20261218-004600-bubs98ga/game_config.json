@@ -1,0 +1,31 @@
+{
+  "title": "Entrika 101",
+  "subtitle": "İki dizi, sıfır huzur.",
+  "factPoints": 10,
+  "varWrongBonus": 5,
+  "achievementBonus": 15,
+  "adminBonus": 50,
+  "playerName": "Kevser",
+  "adminName": "Alperen",
+  "soundEnabledByDefault": false,
+  "rewardAlways": true,
+  "rewardMessage": "Hediyen yanındaki kişide. Kendisi şu an hiç haberi yokmuş gibi davranıyor olabilir.",
+  "finalNote": "Şu puanları görünce torpil yaptığım biraz belli oldu galiba. Neyse, sen daha kutuyu görmedin.",
+  "credits": "Buraya kadar izlediysen bir şey söyleyeyim mi? Ben bu oyunu seninle yan yana oynamak için yaptım.",
+  "narrator": {
+    "7": "{player}, o ekran görüntüsünü kim paylaşmıştı, hatırladın mı? {q5}. Bakalım bu laf kaç dakikada gruba düşecek.",
+    "8": "Daha demin sofrayı kurtarmak için “{q6}” demiştin. Bak, şimdi bir de ilişkileri kurtarıyoruz.",
+    "10": "{player}, sen ilk bölümde “{q1}” derken ben daha şimdiden bu son sahneyi düşünüyordum."
+  },
+  "producerNote": "{player}, bu oyunu hazırlarken en çok hangi şıkta güleceğini merak ettim. Şimdi de oyundan çok sana bakıyorum galiba. Bir ara kahve içerken en sevdiğin sahneyi anlatırsan çok hoşuma gider.",
+  "creditLines": [
+    "Başrolde",
+    "{player}",
+    "Oyunu yapan ve puanları biraz abartan",
+    "{admin}",
+    "Sofradan bir türlü kalkamayanlar",
+    "Tekin ve Ünal aileleri",
+    "Özel teşekkür",
+    "“Bir bölüm daha” diyenlere"
+  ]
+}

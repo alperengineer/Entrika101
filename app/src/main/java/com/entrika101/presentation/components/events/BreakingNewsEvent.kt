@@ -19,9 +19,11 @@ fun BreakingNewsEvent(scene: Scene) {
         Text(scene.title, Modifier.weight(1f), color = Cream, fontWeight = FontWeight.Black)
         Text("● CANLI", color = Cream, fontWeight = FontWeight.Bold)
     }
-    Eyebrow("Son dakika", Rose)
-    Heading(scene.context)
-    Body(scene.message, Cream)
+    FamilyChat(scene)
+    if (scene.chat.isEmpty()) {
+        Heading(scene.context)
+        Body(scene.message, Cream)
+    }
     Box(Modifier.fillMaxWidth().background(Gold).padding(vertical = 8.dp)) {
         Text("   SON DAKİKA   ◆   " + scene.message + "   ◆   " + scene.context,
             Modifier.basicMarquee(iterations = Int.MAX_VALUE, initialDelayMillis = 0, velocity = 52.dp),

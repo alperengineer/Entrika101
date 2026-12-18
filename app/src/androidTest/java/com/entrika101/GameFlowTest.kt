@@ -37,6 +37,10 @@ class GameFlowTest {
         val scenario = rule.activityRule.scenario
         for (q in data.questions) {
             rule.onNodeWithText(q.question).assertExists()
+            if (q.id == 5) {
+                tap("Sesi aç ve dinle")
+                rule.onNodeWithText("Repliği tekrar dinle").assertExists()
+            }
             val choice = q.options.first()
             tap(choice.text)
             rule.onNodeWithText(choice.reaction.message).assertExists()
@@ -50,11 +54,16 @@ class GameFlowTest {
                 scenario.moveToState(Lifecycle.State.RESUMED)
                 rule.onNodeWithText(choice.reaction.message).assertExists()
             }
-            if (q.id == 3) rule.onNodeWithContentDescription("Sesi aç").performClick()
             tap("Devam et")
             for (event in q.events) {
                 val content = data.events.getValue(event)
                 if (content.title.isNotBlank()) rule.onNodeWithText(content.title).assertExists()
+                if (event == TrollEventType.BREAKING_NEWS) {
+                    rule.onNodeWithText(content.chatTitle).assertExists()
+                    tap("Tümünü göster")
+                    rule.onNodeWithText(content.variants.getValue(choice.id)).assertExists()
+                    rule.onNodeWithText(content.chat.last().text).assertExists()
+                }
                 tap(if (event == TrollEventType.AD_BREAK) content.skipLabel else "Geç")
             }
         }

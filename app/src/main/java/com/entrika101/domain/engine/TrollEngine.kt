@@ -19,7 +19,19 @@ class TrollEngine(private val data: GameData) {
             VAR -> if (answers.getValue(4).correct == true)
                 base.copy(message = content.correct)
             else base.copy(message = content.wrong, bonus = config.varWrongBonus)
-            BREAKING_NEWS -> base.copy(context = "Ekran görüntüsünü paylaşan kişi: " + answers.getValue(5).option.text)
+            BREAKING_NEWS -> {
+                val selected = answers.getValue(5).option
+                base.copy(
+                    context = "Ekran görüntüsünü paylaşan kişi: " + selected.text,
+                    chatTitle = content.chatTitle,
+                    chat = content.chat.map { line ->
+                        if (line.attachment) line.copy(
+                            sender = selected.text,
+                            text = content.variants[selected.id] ?: line.text
+                        ) else line
+                    }
+                )
+            }
             AD_BREAK -> base.copy(skipLabel = content.skipLabel)
             FAMILY_COUNCIL -> base.copy(context = "Gündem önerisi: " + answers.getValue(6).option.text)
             CALLBACK -> {

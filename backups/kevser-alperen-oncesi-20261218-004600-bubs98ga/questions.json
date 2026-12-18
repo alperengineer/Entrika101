@@ -1,0 +1,450 @@
+[
+  {
+    "id": 1,
+    "series": "YAPRAK_DOKUMU",
+    "type": "FACT",
+    "question": "Şevket ile Ferhunde nerede tanışmıştır?",
+    "correctAnswer": "B",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bir düğünde",
+        "reaction": {
+          "message": "O düğünde Hayriye Hanım da olsa Ferhunde’yi kapıdan çevirirdi.",
+          "mediaId": "hayriye_shock"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Bankada",
+        "reaction": {
+          "message": "Ah Şevket, keşke o gün izin alsaydın.",
+          "mediaId": "ferhunde_glass"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Bir vapur yolculuğunda",
+        "reaction": {
+          "message": "Vapurda tanışsalar Şevket’e “Bir sonraki iskelede in!” diye bağırırdım.",
+          "mediaId": "ali_angry"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Bir aile yemeğinde",
+        "reaction": {
+          "message": "Hayriye Hanım daha çorbayı koymadan “Bu kız kim şimdi?” diye sorardı.",
+          "mediaId": "hayriye_stare"
+        }
+      }
+    ],
+    "events": [],
+    "sourcePage": "https://www.tabii.com/tr/detail/4428/yaprak-dokumu"
+  },
+  {
+    "id": 2,
+    "series": "YAPRAK_DOKUMU",
+    "type": "QUOTE",
+    "question": "“Senin ilacın bende Hayriye” diyen karakter kim?",
+    "correctAnswer": "C",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tahsin",
+        "reaction": {
+          "message": "Tahsin mi? Cevriye Hanım duymasın, şimdi bir de bunu açıklayacağız.",
+          "mediaId": "fikret_cevriye"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Şevket",
+        "reaction": {
+          "message": "Şevket annesine “Anne” deyince bile benim içime bir sıkıntı çöküyor.",
+          "mediaId": "hayriye_shock"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Ali Rıza Bey",
+        "reaction": {
+          "message": "Ali Rıza Bey’in de böyle tatlı tatlı konuştuğu günler vardı, hatırladın mı?",
+          "mediaId": "ali_dance"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Oğuz",
+        "reaction": {
+          "message": "Oğuz mu dedin sen? Bir dakika, çayımı yutayım.",
+          "mediaId": "ali_angry"
+        }
+      }
+    ],
+    "events": [],
+    "optionalAudioId": "ali_replik",
+    "sourceNote": "Oyuncuya ses kapalıyken de yerel kaydın metni gösterilir.",
+    "sourcePage": "https://www.youtube.com/watch?v=3j97mwttyrw"
+  },
+  {
+    "id": 3,
+    "series": "KIZILCIK_SERBETI",
+    "type": "FACT",
+    "question": "Kızılcık Şerbeti’nin ilk bölümünde Kıvılcım’ın mesleği nedir?",
+    "correctAnswer": "D",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avukat",
+        "reaction": {
+          "message": "Avukat olsa ilk iş Fatih’e “Sen artık konuşma” derdi herhalde.",
+          "mediaId": "nilay"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Psikolog",
+        "reaction": {
+          "message": "O evde bir psikolog lazım, orası kesin.",
+          "mediaId": "omer_tired"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Üniversite profesörü",
+        "reaction": {
+          "message": "Ders anlatır gibi konuşuyor ya, ben de bir an düşündüm.",
+          "mediaId": "pembe_gorkem"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Lise müdürü",
+        "reaction": {
+          "message": "Tabii ki müdür hanım. O bakışı görünce insanın gömleğini pantolonuna sokası geliyor.",
+          "mediaId": "nursema_queen"
+        }
+      }
+    ],
+    "events": [
+      "TWITTER"
+    ],
+    "sourcePage": "https://www.showtv.com.tr/dizi/tum_bolumler/kizilcik-serbeti-sezon-1-bolum-1-izle/107529"
+  },
+  {
+    "id": 4,
+    "series": "YAPRAK_DOKUMU",
+    "type": "FACT",
+    "question": "Fikret evlenmek üzere hangi şehre gider?",
+    "correctAnswer": "B",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bursa",
+        "reaction": {
+          "message": "Bursa’ya gitseydi belki bir İskender yer, biraz keyfi yerine gelirdi.",
+          "mediaId": "hayriye_stare"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Adapazarı",
+        "reaction": {
+          "message": "Adapazarı’na kadar gittik, kapıyı Cevriye Hanım açtı. Ah be Fikret…",
+          "mediaId": "fikret_cevriye"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Eskişehir",
+        "reaction": {
+          "message": "Fikret’i Porsuk kenarında tek başına çay içerken düşündüm de… Keşke.",
+          "mediaId": "ferhunde_sad"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Ankara",
+        "reaction": {
+          "message": "Ankara’ya niye gidiyor Fikret, babasının tayinini mi isteyecek?",
+          "mediaId": "ali_angry"
+        }
+      }
+    ],
+    "events": [
+      "VAR"
+    ],
+    "sourcePage": "https://www.kanald.com.tr/yaprakdokumu/ozetler/576.aspx"
+  },
+  {
+    "id": 5,
+    "series": "YAPRAK_DOKUMU",
+    "type": "TROLL",
+    "question": "Tekin ailesinin WhatsApp grubu olsaydı aileyi dağıtacak ekran görüntüsünü kim atardı?",
+    "correctAnswer": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ferhunde",
+        "reaction": {
+          "message": "Ferhunde önce “Herkes burada mı?” diye bir yoklar, sonra atar.",
+          "mediaId": "ferhunde_glass"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Hayriye Hanım",
+        "reaction": {
+          "message": "“Kızım, bunu bir tek sen görüyorsun, değil mi?” Anne, gruba attın!",
+          "mediaId": "hayriye_gossip"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Leyla",
+        "reaction": {
+          "message": "Leyla tam silecekken altta o yazı çıkar… “Necla yazıyor…”",
+          "mediaId": "hayriye_shock"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Cevriye Hanım",
+        "reaction": {
+          "message": "Cevriye Hanım’ı gruba kim ekledi? Önce onu bir bulalım.",
+          "mediaId": "fikret_cevriye"
+        }
+      }
+    ],
+    "events": [
+      "BREAKING_NEWS",
+      "AD_BREAK"
+    ],
+    "optionalAudioId": "cevriye_replik"
+  },
+  {
+    "id": 6,
+    "series": "KIZILCIK_SERBETI",
+    "type": "TROLL",
+    "question": "Ünal ailesinin akşam yemeğinde herkesin aynı fikirde olması için ne gerekir?",
+    "correctAnswer": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pembe’nin toplantıyı yönetmesi",
+        "reaction": {
+          "message": "Pembe “Anlaştık o zaman” der. Kimin neye evet dediği hâlâ meçhul.",
+          "mediaId": "pembe_gorkem"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Kıvılcım’ın sunum hazırlaması",
+        "reaction": {
+          "message": "Kıvılcım daha “İlk olarak…” derken Pembe tatlıları getirir.",
+          "mediaId": "nilay"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Fatih’in susması",
+        "reaction": {
+          "message": "Bir akşam da deneyelim şunu. Bakalım yemek sıcakken bitecek mi?",
+          "mediaId": "nursema_queen"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Dizinin yayından kaldırılması",
+        "reaction": {
+          "message": "Sen bayağı dolmuşsun bunlara. Peki biz şimdi ne izleyeceğiz?",
+          "mediaId": "omer_tired"
+        }
+      }
+    ],
+    "events": [
+      "FAMILY_COUNCIL"
+    ]
+  },
+  {
+    "id": 7,
+    "series": "YAPRAK_DOKUMU",
+    "type": "TROLL",
+    "question": "Ferhunde sana aramızda kalsın diyerek bir şey anlatmak istiyor. Ne yaparsın?",
+    "correctAnswer": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Bütün detayları öğrenirim",
+        "reaction": {
+          "message": "İçimden “Sakın sorma” diyorum. Ağzımdan “Ee, sonra ne oldu?” çıkıyor.",
+          "mediaId": "ferhunde_glass"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Fikret’i ararım",
+        "reaction": {
+          "message": "Fikret telefonu açar açmaz “Yine ne yaptı?” der. İsim vermene bile gerek yok.",
+          "mediaId": "fikret_cevriye"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Ses kaydını açarım",
+        "reaction": {
+          "message": "Tam en önemli yere gelmişsiniz… “Depolama alanı dolu.”",
+          "mediaId": "hayriye_gossip"
+        }
+      },
+      {
+        "id": "D",
+        "text": "İstanbul’u terk ederim",
+        "reaction": {
+          "message": "Fikret de öyle yaptı. Adapazarı’na gitme de nereye gidersen git.",
+          "mediaId": "ferhunde_sad"
+        }
+      }
+    ],
+    "events": [
+      "CALLBACK",
+      "ACHIEVEMENT",
+      "BONUS"
+    ],
+    "optionalAudioId": "ferhunde_replik"
+  },
+  {
+    "id": 8,
+    "series": "KIZILCIK_SERBETI",
+    "type": "TROLL",
+    "question": "Kızılcık Şerbeti evreninde huzurlu ilişki için ne tavsiye edersin?",
+    "correctAnswer": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Aileleri tanıştırmamasını",
+        "reaction": {
+          "message": "İki taraf da “Bir çay içip kalkarız” dedi mi zaten geçmiş olsun.",
+          "mediaId": "nilay"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Fatih’ten tavsiye almamasını",
+        "reaction": {
+          "message": "Hele bir de “Ben olsam…” diye başlarsa hiç dinlemeden kalk.",
+          "mediaId": "nursema_queen"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Senaristle iletişimini kesmesini",
+        "reaction": {
+          "message": "Senaristi engelledik de Nilay’da numaran var mı?",
+          "mediaId": "omer_tired"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Dizinin dışından birini bulmasını",
+        "reaction": {
+          "message": "Şöyle akşam eve gelip “Ne yiyelim?” diye soran biri. Çok mu şey istiyoruz?",
+          "mediaId": "pembe_gorkem"
+        }
+      }
+    ],
+    "events": [
+      "ADMIN_BONUS"
+    ],
+    "optionalAudioId": "fatih_replik"
+  },
+  {
+    "id": 9,
+    "series": "YAPRAK_DOKUMU",
+    "type": "TROLL",
+    "question": "Tekin ailesinin evinde 24 saat kalman gerekiyor. Yanına kimi alırsın?",
+    "correctAnswer": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Bir psikolog",
+        "reaction": {
+          "message": "Psikolog ilk yarım saatte “Bir dakika, kim kiminle evliydi?” diye sorar.",
+          "mediaId": "hayriye_stare"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Bir avukat",
+        "reaction": {
+          "message": "İyi düşündün. Daha ayakkabıları çıkarmadan bir şey imzalatabilirler.",
+          "mediaId": "ali_angry"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Ferhunde’yi durdurabilecek birini",
+        "reaction": {
+          "message": "Bulursan bana da haber ver. Fikret yıllardır o kişiyi arıyor.",
+          "mediaId": "ferhunde_glass"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Yanımda oturan kişiyi",
+        "reaction": {
+          "message": "Ben mi? Tamam, gelirim. Ama kapıya yakın oturalım, olur mu?",
+          "mediaId": "ali_dance"
+        }
+      }
+    ],
+    "events": [
+      "PERSONAL_CALLBACK"
+    ]
+  },
+  {
+    "id": 10,
+    "series": "KIZILCIK_SERBETI",
+    "type": "TROLL",
+    "question": "Kızılcık Şerbeti’nde hangisi en büyük senaryo hatası olurdu?",
+    "correctAnswer": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Fatih’in hatasını kabul etmesi",
+        "reaction": {
+          "message": "Fatih “Haklısın” dedi. Bekliyoruz… Arkasından “ama” gelmedi.",
+          "mediaId": "nursema_queen"
+        }
+      },
+      {
+        "id": "B",
+        "text": "Aile yemeğinin huzurlu bitmesi",
+        "reaction": {
+          "message": "Herkes tatlısını yiyip evine mi gitti? Geri sar, kesin bir şey kaçırdık.",
+          "mediaId": "pembe_gorkem"
+        }
+      },
+      {
+        "id": "C",
+        "text": "Herkesin kendi hayatıyla ilgilenmesi",
+        "reaction": {
+          "message": "Peki Nilay bütün gün ne yapacak?",
+          "mediaId": "nilay"
+        }
+      },
+      {
+        "id": "D",
+        "text": "Bir bölüm boyunca kimsenin kavga etmemesi",
+        "reaction": {
+          "message": "Ben bir ara kumandayı elime alıp “Televizyonun sesi mi gitti?” derdim.",
+          "mediaId": "omer_tired"
+        }
+      }
+    ],
+    "events": [
+      "SCRIPT_OVERRIDE"
+    ]
+  }
+]

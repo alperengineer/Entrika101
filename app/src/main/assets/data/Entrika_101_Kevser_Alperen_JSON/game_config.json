@@ -1,0 +1,31 @@
+{
+  "title": "Entrika 101",
+  "subtitle": "İki dizi, sıfır huzur, Kevser'e sınırsız torpil.",
+  "factPoints": 10,
+  "varWrongBonus": 5,
+  "achievementBonus": 15,
+  "adminBonus": 50,
+  "playerName": "Kevser",
+  "adminName": "Alperen",
+  "soundEnabledByDefault": false,
+  "rewardAlways": true,
+  "rewardMessage": "Ödülün yakındaki bir şahısta. Şüpheli: Alperen. İfadesi: 'Ben hiçbir şey bilmiyorum.'",
+  "finalNote": "Puana bakınca torpil yaptığım anlaşılmış olabilir. VAR odasının anahtarı bende. Asıl sürpriz ise henüz açılmadı.",
+  "credits": "Jenerik akıyor ama kaçmak yok: Bu bölümün en güzel kısmı birlikte gülmekti.",
+  "narrator": {
+    "7": "{player}, az önce aile grubunun ekran görüntüsünü '{q5}' sızdırır dedin. Şimdi Ferhunde sana sır anlatacak. Ben bildirimleri kapattım.",
+    "8": "Biraz önce Ünal ailesini '{q6}' diyerek kurtarmaya çalıştın. Şimdi sıra ilişki tavsiyesinde. Fatih'e mikrofon vermiyoruz.",
+    "10": "Kevser, ilk soruda '{q1}' demiştin. On sorudur değişmeyen iki şey var: Bu ailelerde huzur yok, bu oyunda torpil çok."
+  },
+  "producerNote": "Kevser, bu oyunu yazarken en çok hangi şıkta kahkaha atacaksın diye düşündüm. Kodda bug çıkabilir, Ferhunde yine olay çıkarabilir; ama yan yana gülmek için uğraştığıma değdi.",
+  "creditLines": [
+    "Başrolde",
+    "{player}",
+    "Oyun motoru, torpil ve şüpheli puanlardan sorumlu",
+    "{admin}",
+    "Bitmeyen aile meclislerinde",
+    "Tekin ve Ünal aileleri",
+    "Gizli parola",
+    "Astronot (acil durumda kullanılır)"
+  ]
+}

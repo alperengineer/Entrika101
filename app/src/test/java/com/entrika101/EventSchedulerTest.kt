@@ -8,6 +8,23 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class EventSchedulerTest {
+    @Test fun everyScreenshotSenderHasTheirOwnChatAndTheAdStillFollows() {
+        val captions = mutableSetOf<String>()
+        for (letter in "ABCD") {
+            val play = Play()
+            val state = play.play("AAAA" + letter)
+            val news = play.scenes[2]
+            val shared = news.chat.single { it.attachment }
+            assertEquals(state.answers.getValue(5).option.text, shared.sender)
+            captions += shared.text
+            assertTrue(news.chat.any { it.sender == null && it.text.contains("ayrıldı") })
+            assertTrue(news.chat.any { it.sender == null && it.text.contains("ekledi") })
+            assertEquals(TrollEventType.AD_BREAK, play.scenes[3].type)
+            assertEquals(5, state.index)
+        }
+        assertEquals(4, captions.size)
+    }
+
     @Test fun commentaryUsesTheCurrentSessionAndConfiguredNames() {
         val tweets = mutableSetOf<String>()
         for (letter in "ABCD") {

@@ -1,5 +1,6 @@
 package com.entrika101.domain.engine
 
+import com.entrika101.data.model.AudioRole
 import com.entrika101.data.model.MediaAsset
 import com.entrika101.data.repository.GameData
 import com.entrika101.domain.model.GameSession
@@ -22,11 +23,16 @@ class GameEngine(private val data: GameData) {
         return GameUiState.Ready(data.config, s, q, data.questions.size,
             data.questions.count { it.correctAnswer != null }, RewardEngine.rank(s.score.correct),
             audioFor(s, action),
+            hasQuote = hasQuote(s),
             narration = if (s.phase == Reaction) narrator.line(data.config.narrator[q.id.toString()].orEmpty(), s.answers) else "",
             producerNote = narrator.line(data.config.producerNote),
             creditLines = data.config.creditLines.map { narrator.line(it) }
         )
     }
+
+    private fun hasQuote(s: GameSession): Boolean =
+        s.phase == Question &&
+            data.media.audio(data.questions[s.index].optionalAudioId)?.role == AudioRole.SPEECH
 
     private fun audioFor(s: GameSession, action: GameAction?): MediaAsset? {
         if (!s.sound) return null
@@ -63,7 +69,11 @@ class GameEngine(private val data: GameData) {
         if (action == ToggleSound) return s.copy(sound = !s.sound)
         return when (s.phase) {
             Welcome -> if (action == Start) s.copy(phase = Question) else s
-            Question -> if (action is SelectOption) select(s, action.id) else s
+            Question -> when {
+                action is SelectOption -> select(s, action.id)
+                action == ReplayQuote && s.sound && hasQuote(s) -> s.copy(replayCount = s.replayCount + 1)
+                else -> s
+            }
             Reaction -> if (action == Continue) advance(s) else s
             Event -> if (action == Continue || action == SkipEvent) advance(s) else s
             Finale -> if (action == RevealReward) s.copy(phase = RewardReveal) else s
@@ -76,7 +86,7 @@ class GameEngine(private val data: GameData) {
         val q = data.questions[s.index]
         val option = q.options.find { it.id == id } ?: return s
         val result = reactions.resolve(q, option, s.answers[q.id - 1]?.gif)
-        return s.copy(phase = Reaction, answers = s.answers + (q.id to result),
+        return s.copy(phase = Reaction, replayCount = 0, answers = s.answers + (q.id to result),
             score = scores.answer(s.score, result.correct), queue = EventScheduler.schedule(q))
     }
 

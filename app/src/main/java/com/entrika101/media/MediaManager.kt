@@ -46,14 +46,15 @@ fun rememberMediaManager(
     paused: Boolean,
     phase: GamePhase,
     index: Int,
-    event: TrollEventType?
+    event: TrollEventType?,
+    replayCount: Int
 ): MediaManager {
     val context = LocalContext.current.applicationContext
     val manager = remember(context) { MediaManager(context) }
     DisposableEffect(manager) { onDispose { manager.dispose() } }
     // A cue plays once per scene, including when adjacent scenes share the same file.
-    var played by rememberSaveable(phase, index, event, clip) { mutableStateOf(false) }
-    LifecycleResumeEffect(phase, index, event, clip, paused, manager) {
+    var played by rememberSaveable(phase, index, event, clip, replayCount) { mutableStateOf(false) }
+    LifecycleResumeEffect(phase, index, event, clip, replayCount, paused, manager) {
         if (clip != null && !paused && (!played || clip.role == AudioRole.MUSIC)) {
             played = true
             manager.play(clip)

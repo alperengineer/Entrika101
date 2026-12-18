@@ -78,6 +78,28 @@ class GameAudioTest {
         assertEquals("credits", full.render(full.reduce(s, Finish)).audio?.id)
     }
 
+    @Test fun replayOnlyRestartsAvailableSpeechOnAnAudibleQuestion() {
+        val full = GameEngine(gameData(true))
+        val first = full.reduce(full.reduce(full.initial(), Start), ToggleSound)
+        assertFalse(full.render(first).hasQuote)
+        assertSame(first, full.reduce(first, ReplayQuote))
+        for (episode in listOf(2, 5, 7, 8)) {
+            val question = first.copy(index = episode - 1)
+            val muted = question.copy(sound = false)
+            assertTrue(full.render(muted).hasQuote)
+            assertSame(muted, full.reduce(muted, ReplayQuote))
+            assertFalse(engine.render(question).hasQuote)
+            assertSame(question, engine.reduce(question, ReplayQuote))
+            val twice = full.reduce(full.reduce(question, ReplayQuote), ReplayQuote)
+            assertEquals(question.copy(replayCount = 2), twice)
+            assertEquals(full.render(question).audio, full.render(twice).audio)
+            val answer = full.reduce(twice, SelectOption("A"))
+            assertEquals(0, answer.replayCount)
+            assertFalse(full.render(answer).hasQuote)
+            assertSame(answer, full.reduce(answer, ReplayQuote))
+        }
+    }
+
     @Test fun absentEffectsAndQuoteRemainSilent() {
         val empty = GameEngine(gameData(false))
         val enabled = empty.reduce(empty.initial(), ToggleSound)

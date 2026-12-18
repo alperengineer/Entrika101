@@ -39,7 +39,13 @@ class AudioPlaybackTest {
         waitForSound(false)
         scenario.moveToState(Lifecycle.State.RESUMED)
         rule.onNodeWithText("Devam et").performScrollTo().performClick()
-        if (AssetDataSource(rule.activity.assets).exists("audio/ali_replik.mp3")) waitForSound(true)
+        if (AssetDataSource(rule.activity.assets).exists("audio/ali_replik.mp3")) {
+            waitForSound(true)
+            waitForSound(false)
+            rule.onNodeWithText("Repliği tekrar dinle").performScrollTo().performClick()
+            waitForSound(true)
+            rule.onNodeWithText("10 puan").assertExists()
+        }
         rule.onNodeWithContentDescription("Sesi kapat").performClick()
         waitForSound(false)
     }

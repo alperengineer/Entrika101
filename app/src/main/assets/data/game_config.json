@@ -1,6 +1,6 @@
 {
   "title": "Entrika 101",
-  "subtitle": "İki dizi, sıfır huzur.",
+  "subtitle": "İki dizi, sıfır huzur, Kevser'e sınırsız torpil.",
   "factPoints": 10,
   "varWrongBonus": 5,
   "achievementBonus": 15,
@@ -9,23 +9,23 @@
   "adminName": "Alperen",
   "soundEnabledByDefault": false,
   "rewardAlways": true,
-  "rewardMessage": "Hediyen yanındaki kişide. Kendisi şu an hiç haberi yokmuş gibi davranıyor olabilir.",
-  "finalNote": "Şu puanları görünce torpil yaptığım biraz belli oldu galiba. Neyse, sen daha kutuyu görmedin.",
-  "credits": "Buraya kadar izlediysen bir şey söyleyeyim mi? Ben bu oyunu seninle yan yana oynamak için yaptım.",
+  "rewardMessage": "Ödülün yakındaki bir şahısta. Şüpheli: Alperen. İfadesi: 'Ben hiçbir şey bilmiyorum.'",
+  "finalNote": "Puana bakınca torpil yaptığım anlaşılmış olabilir. VAR odasının anahtarı bende. Asıl sürpriz ise henüz açılmadı.",
+  "credits": "Jenerik akıyor ama kaçmak yok: Bu bölümün en güzel kısmı birlikte gülmekti.",
   "narrator": {
-    "7": "{player}, o ekran görüntüsünü kim paylaşmıştı, hatırladın mı? {q5}. Bakalım bu laf kaç dakikada gruba düşecek.",
-    "8": "Daha demin sofrayı kurtarmak için “{q6}” demiştin. Bak, şimdi bir de ilişkileri kurtarıyoruz.",
-    "10": "{player}, sen ilk bölümde “{q1}” derken ben daha şimdiden bu son sahneyi düşünüyordum."
+    "7": "{player}, az önce aile grubunun ekran görüntüsünü '{q5}' sızdırır dedin. Şimdi Ferhunde sana sır anlatacak. Ben bildirimleri kapattım.",
+    "8": "Biraz önce Ünal ailesini '{q6}' diyerek kurtarmaya çalıştın. Şimdi sıra ilişki tavsiyesinde. Fatih'e mikrofon vermiyoruz.",
+    "10": "Kevser, ilk soruda '{q1}' demiştin. On sorudur değişmeyen iki şey var: Bu ailelerde huzur yok, bu oyunda torpil çok."
   },
-  "producerNote": "{player}, bu oyunu hazırlarken en çok hangi şıkta güleceğini merak ettim. Şimdi de oyundan çok sana bakıyorum galiba. Bir ara kahve içerken en sevdiğin sahneyi anlatırsan çok hoşuma gider.",
+  "producerNote": "Kevser, bu oyunu yazarken en çok hangi şıkta kahkaha atacaksın diye düşündüm. Kodda bug çıkabilir, Ferhunde yine olay çıkarabilir; ama yan yana gülmek için uğraştığıma değdi.",
   "creditLines": [
     "Başrolde",
     "{player}",
-    "Oyunu yapan ve puanları biraz abartan",
+    "Oyun motoru, torpil ve şüpheli puanlardan sorumlu",
     "{admin}",
-    "Sofradan bir türlü kalkamayanlar",
+    "Bitmeyen aile meclislerinde",
     "Tekin ve Ünal aileleri",
-    "Özel teşekkür",
-    "“Bir bölüm daha” diyenlere"
+    "Gizli parola",
+    "Astronot (acil durumda kullanılır)"
   ]
 }

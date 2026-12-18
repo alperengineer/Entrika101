@@ -1,5 +1,6 @@
 package com.entrika101.data.model
 
+import com.entrika101.domain.model.ChatLine
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -9,6 +10,8 @@ data class EventContent(
     val context: String = "",
     val message: String = "",
     val posts: List<String> = emptyList(),
+    val chatTitle: String = "",
+    val chat: List<ChatLine> = emptyList(),
     val correct: String = "",
     val wrong: String = "",
     val skipLabel: String = "",

@@ -45,7 +45,7 @@ fun Entrika101App(game: GameViewModel, exit: () -> Unit) {
             confirmButton = { TextButton(onClick = exit) { Text("Çık") } },
             dismissButton = { TextButton(onClick = { confirmExit = false }) { Text("Oyunda kal") } })
     }
-    val media = rememberMediaManager(ui.audio, confirmExit, s.phase, s.index, s.scene?.type)
+    val media = rememberMediaManager(ui.audio, confirmExit, s.phase, s.index, s.scene?.type, s.replayCount)
     val dispatch: (GameAction) -> Unit = { game.dispatch(ui, it) }
     val episode = s.phase == Question || s.phase == Reaction || s.phase == Event
     val tint = if (episode && ui.question.series == Series.YAPRAK_DOKUMU) Olive else Wine
@@ -81,7 +81,9 @@ fun Entrika101App(game: GameViewModel, exit: () -> Unit) {
                             verticalArrangement = Arrangement.Center) {
                             when (s.phase) {
                                 Welcome -> WelcomeScreen(ui) { dispatch(Start) }
-                                Question -> QuestionScreen(ui) { dispatch(SelectOption(it)) }
+                                Question -> QuestionScreen(ui,
+                                    listen = { dispatch(if (s.sound) ReplayQuote else ToggleSound) },
+                                    choose = { dispatch(SelectOption(it)) })
                                 Reaction -> ReactionScreen(ui, media) { dispatch(Continue) }
                                 Event -> SpecialEventScreen(requireNotNull(s.scene),
                                     { dispatch(Continue) }, { dispatch(SkipEvent) })

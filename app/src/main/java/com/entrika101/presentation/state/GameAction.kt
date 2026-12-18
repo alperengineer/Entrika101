@@ -8,5 +8,6 @@ sealed interface GameAction {
     data object RevealReward : GameAction
     data object Finish : GameAction
     data object Restart : GameAction
+    data object ReplayQuote : GameAction
     data object ToggleSound : GameAction
 }

@@ -1,0 +1,70 @@
+{
+  "TWITTER": {
+    "title": "#KıvılcımHocam #Entrika101",
+    "posts": [
+      "@dizibagimlisi: Kıvılcım gözlüğünü düzeltti, Ünal ailesi topluca sessize geçti.",
+      "@metrodaizleyen: Kevser'e sabah metroda dinlemelik şarkı, akşam da aile meclisi çıktı. Bu ne yoğun program?",
+      "@entrikahaber: İlk soruda '{q1}' dendi. Şevket ile Ferhunde'nin tanışma anı hâlâ MASAK incelemesinde."
+    ],
+    "optionalAudioId": "notification",
+    "variants": {
+      "A": "@dizihukuku: Kıvılcım avukat olsa Fatih'in her 'Ben anlatayım' deyişine itiraz ederdi.",
+      "B": "@terapikoltuğu: Psikolog dedin ama bu iki aile için tek kişilik seans yetmez, stadyum kirala.",
+      "C": "@kampusteyiz: Profesör olsaydı Ünal ailesi onun dersinden topluca bütünlemeye kalırdı.",
+      "D": "@okulzili: Müdür hanım doğru cevap. Koridorda görünce kendiliğinden sıraya giriyoruz."
+    }
+  },
+  "VAR": {
+    "correct": "VAR 9 dakika inceledi. Karar: Adapazarı! Fikret'in başına gelenleri inceleyen ise hâlâ yok.",
+    "wrong": "Üç kez geri sardık, Fikret yine Adapazarı'na gitti. Admin 'Yanlış da olsa 5 puanı yazın' dedi.",
+    "optionalAudioId": "var_whistle"
+  },
+  "BREAKING_NEWS": {
+    "title": "SON DAKİKA: TEKİN AİLESİ",
+    "message": "Aile grubunda 186 yeni mesaj! Ali Rıza Bey gruptan çıktı, Hayriye Hanım geri ekledi. Ferhunde ekran görüntüsünü sabitledi.",
+    "optionalAudioId": "notification"
+  },
+  "AD_BREAK": {
+    "title": "FERHUNDOL PRO MAX",
+    "message": "'Bir tablet aldım, Ferhunde üç yeni sır öğrendi.'\nYan etkiler: 47 bildirim, iki aile meclisi. Ürün de reklam da tamamen uydurmadır.",
+    "skipLabel": "Reklamı geç, aile zaten dağıldı.",
+    "optionalAudioId": "tv_static"
+  },
+  "FAMILY_COUNCIL": {
+    "title": "ACİL TOPLANTI: ÜNAL AİLESİ",
+    "message": "Gündem: Akşam yemeği. Sonuç: 0 uzlaşma, 6 itiraz, 1 Nilay yorumu. Fatih hâlâ 'Bir şey açıklayacağım' diyor.",
+    "optionalAudioId": "notification"
+  },
+  "CALLBACK": {
+    "ifQ5A": "Az önce ekran görüntüsünü Ferhunde'nin atacağını bildin. Şimdi sana 'Aramızda kalsın' diyor. Kevser, bu bir tuzak sorusu değil; düpedüz tuzak.",
+    "default": "Tekin ailesinin ekran görüntüsü daha unutulmadı. Ferhunde sana sır veriyorsa iki ihtimal var: Ya tuzaktasın ya da zaten gruptasın.",
+    "optionalAudioId": "tv_static"
+  },
+  "ACHIEVEMENT": {
+    "title": "Ferhunde'ye Karşı Savunma Sertifikası",
+    "message": "Tebrikler Kevser! Bu belge e-Devlet'te görünmez. İstersen Alperen çıktısını alıp çerçeveletsin; torpil de dahil.",
+    "optionalAudioId": "tada"
+  },
+  "BONUS": {
+    "points": 15,
+    "optionalAudioId": "cash_register"
+  },
+  "ADMIN_BONUS": {
+    "points": 50,
+    "message": "Bağımsız puan kurulu toplandı. Üyeler: Alperen. Karar: Kevser'e +50 puan. İtiraz mercii: yine Alperen.",
+    "optionalAudioId": "cash_register",
+    "context": "Özel torpil işlemi: {player}\nOnaylayan: {admin}\nDenetleyen: yine {admin}"
+  },
+  "PERSONAL_CALLBACK": {
+    "ifQ9D": "Kevser yanındaki kişiyi seçti. Admin bir an sustu, sonra gereksiz mutlu oldu. Oyunda hata yok; Alperen'de küçük bir heyecan var.",
+    "default": "Mantıklı seçim. Ama Tekin ailesine girerken kapıda beklemeyi kabul edecek bir Alperen de var, bilgin olsun.",
+    "optionalAudioId": "notification",
+    "context": "{player}, Tekin ailesine kimi götürecektin?\nSeçimin: '{q9}'"
+  },
+  "SCRIPT_OVERRIDE": {
+    "title": "SENARİSTLER ACİL TOPLANDI",
+    "message": "Senaryo değişti: Bir bölüm boyunca kimse huzurlu olamayacak. Kevser oyuna devam ediyor, Alperen ise torpil dosyasını saklıyor.",
+    "optionalAudioId": "error",
+    "context": "Bölüm sonu kararı: {admin} yine senaryoya karıştı. {player} isterse bu kararı da iptal edebilir."
+  }
+}

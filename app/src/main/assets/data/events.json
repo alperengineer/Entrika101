@@ -1,48 +1,94 @@
 {
   "TWITTER": {
-    "title": "#KıvılcımHocam",
+    "title": "#KıvılcımHocam #Entrika101",
     "posts": [
-      "@kivilcimfc: Kıvılcım gözlüğünü çıkardı, ben oturduğum yerde toparlandım.",
-      "@diziisleri: Sofrada biri de “Hocam, zil çaldı” desin artık.",
-      "@yapimekibi: Daha az önce Şevket’le Ferhunde için “{q1}” diyorduk. Ne ara bu eve geldik?"
+      "@dizibagimlisi: Kıvılcım gözlüğünü düzeltti, Ünal ailesi topluca sessize geçti.",
+      "@metrodaizleyen: Kevser'e sabah metroda dinlemelik şarkı, akşam da aile meclisi çıktı. Bu ne yoğun program?",
+      "@entrikahaber: İlk soruda '{q1}' dendi. Şevket ile Ferhunde'nin tanışma anı hâlâ MASAK incelemesinde."
     ],
     "optionalAudioId": "notification",
     "variants": {
-      "A": "@dizihukuku: Kıvılcım avukat olsa Fatih’in her “Bir açıklamam var” deyişinde itiraz ederdi.",
-      "B": "@terapikoltuğu: Kıvılcım psikolog olsa kendi ailesine randevu vermekten bize sıra gelmezdi.",
-      "C": "@kampusteyiz: Profesör dediniz de Kıvılcım’ın dersinde arka sırada konuşabilen var mı acaba?",
-      "D": "@okulzili: Bizim okulun müdürü de böyleydi. Koridorda görünce durup dururken özür dilerdik."
+      "A": "@dizihukuku: Kıvılcım avukat olsa Fatih'in her 'Ben anlatayım' deyişine itiraz ederdi.",
+      "B": "@terapikoltuğu: Psikolog dedin ama bu iki aile için tek kişilik seans yetmez, stadyum kirala.",
+      "C": "@kampusteyiz: Profesör olsaydı Ünal ailesi onun dersinden topluca bütünlemeye kalırdı.",
+      "D": "@okulzili: Müdür hanım doğru cevap. Koridorda görünce kendiliğinden sıraya giriyoruz."
     }
   },
   "VAR": {
-    "correct": "Bir daha baktık. Adapazarı demişsin zaten. Seni boşuna beklettik.",
-    "wrong": "Üç kere geri sardık, Fikret yine Adapazarı’na gitti. Admin de “Şu 5 puanı benden yazın” dedi.",
+    "correct": "VAR 9 dakika inceledi. Karar: Adapazarı! Fikret'in başına gelenleri inceleyen ise hâlâ yok.",
+    "wrong": "Üç kez geri sardık, Fikret yine Adapazarı'na gitti. Admin 'Yanlış da olsa 5 puanı yazın' dedi.",
     "optionalAudioId": "var_whistle"
   },
   "BREAKING_NEWS": {
-    "title": "TEKİN HABER",
-    "message": "Grupta 186 yeni mesaj var. Ali Rıza Bey gruptan çıktı. Hayriye Hanım geri ekledi.",
-    "optionalAudioId": "notification"
+    "title": "SON DAKİKA: TEKİN AİLESİ",
+    "message": "Aile grubunda 186 yeni mesaj! Ali Rıza Bey gruptan çıktı, Hayriye Hanım geri ekledi. Ferhunde ekran görüntüsünü sabitledi.",
+    "optionalAudioId": "notification",
+    "chatTitle": "Tekin Ailesi ❤️",
+    "chat": [
+      {
+        "sender": "Hayriye Hanım",
+        "text": "Bu grubu kim kurdu şimdi?",
+        "time": "20:41"
+      },
+      {
+        "sender": "Ferhunde",
+        "text": "Ben anneciğim 😊",
+        "time": "20:41"
+      },
+      {
+        "sender": "{q5}",
+        "text": "Bir de şuna bakın.",
+        "attachmentLabel": "▧  Ekran görüntüsü",
+        "time": "20:42"
+      },
+      {
+        "sender": "Fikret",
+        "text": "Ben iki dakika çay koymaya gittim. Ne oldu yine?",
+        "time": "20:42"
+      },
+      {
+        "sender": "Ali Rıza Bey",
+        "text": "Hayriye, ben buradan nasıl çıkıyorum?",
+        "time": "20:43"
+      },
+      {
+        "text": "Ali Rıza Bey gruptan ayrıldı."
+      },
+      {
+        "text": "Hayriye Hanım, Ali Rıza Bey’i tekrar ekledi."
+      },
+      {
+        "sender": "Hayriye Hanım",
+        "text": "Yanlışlıkla çıktın bey, geri aldım seni.",
+        "time": "20:44"
+      }
+    ],
+    "variants": {
+      "A": "Herkes burada mı? Bir şey göstereceğim.",
+      "B": "Fikret, bir tek sen görüyorsun bunu, değil mi kızım?",
+      "C": "Necla, dur! Onu sana atacaktım.",
+      "D": "Ben görmedim sayayım dedim de siz de bir görün."
+    }
   },
   "AD_BREAK": {
-    "title": "FERHUNDOL",
-    "message": "“Bir tane aldım, Ferhunde hâlâ burada.”\nBu reklam da ürün de tamamen uydurma.",
-    "skipLabel": "Reklamı geç, aile dağılıyor.",
+    "title": "FERHUNDOL PRO MAX",
+    "message": "'Bir tablet aldım, Ferhunde üç yeni sır öğrendi.'\nYan etkiler: 47 bildirim, iki aile meclisi. Ürün de reklam da tamamen uydurmadır.",
+    "skipLabel": "Reklamı geç, aile zaten dağıldı.",
     "optionalAudioId": "tv_static"
   },
   "FAMILY_COUNCIL": {
-    "title": "Olağanüstü aile meclisi",
-    "message": "Bir tek çayın tazelenmesine herkes evet dedi. Gerisini yine konuşamadık.",
+    "title": "ACİL TOPLANTI: ÜNAL AİLESİ",
+    "message": "Gündem: Akşam yemeği. Sonuç: 0 uzlaşma, 6 itiraz, 1 Nilay yorumu. Fatih hâlâ 'Bir şey açıklayacağım' diyor.",
     "optionalAudioId": "notification"
   },
   "CALLBACK": {
-    "ifQ5A": "Ekran görüntüsünü Ferhunde’nin atacağını bilmiştin. Şimdi de sana “Aramızda kalsın” diyor. Bak sen şu işe.",
-    "default": "O ekran görüntüsü hâlâ grupta duruyor. Ferhunde de tutmuş sana sır veriyor. Ben olsam iki kere düşünürdüm.",
+    "ifQ5A": "Az önce ekran görüntüsünü Ferhunde'nin atacağını bildin. Şimdi sana 'Aramızda kalsın' diyor. Kevser, bu bir tuzak sorusu değil; düpedüz tuzak.",
+    "default": "Tekin ailesinin ekran görüntüsü daha unutulmadı. Ferhunde sana sır veriyorsa iki ihtimal var: Ya tuzaktasın ya da zaten gruptasın.",
     "optionalAudioId": "tv_static"
   },
   "ACHIEVEMENT": {
-    "title": "Ferhunde’ye Karşı Savunma Sanatları",
-    "message": "Çerçeveletip asarsın. Ferhunde sorarsa “Kursta verdiler” dersin.",
+    "title": "Ferhunde'ye Karşı Savunma Sertifikası",
+    "message": "Tebrikler Kevser! Bu belge e-Devlet'te görünmez. İstersen Alperen çıktısını alıp çerçeveletsin; torpil de dahil.",
     "optionalAudioId": "tada"
   },
   "BONUS": {
@@ -51,20 +97,20 @@
   },
   "ADMIN_BONUS": {
     "points": 50,
-    "message": "“İyi de bu 50 puanı niye verdin?”\n“Canım istedi. Bir itirazın mı var?”",
+    "message": "Bağımsız puan kurulu toplandı. Üyeler: Alperen. Karar: Kevser'e +50 puan. İtiraz mercii: yine Alperen.",
     "optionalAudioId": "cash_register",
-    "context": "Bu da {player} için…\nİmza: {admin}"
+    "context": "Özel torpil işlemi: {player}\nOnaylayan: {admin}\nDenetleyen: yine {admin}"
   },
   "PERSONAL_CALLBACK": {
-    "ifQ9D": "İtiraf edeyim, şıkları yazarken içimden “İnşallah beni seçer” dedim. Şimdi de gülmemi saklayamıyorum.",
-    "default": "Mantıklı. Bir de dönerken bana anlatırsın artık, o evde bir günde neler oluyor merak ettim.",
+    "ifQ9D": "Kevser yanındaki kişiyi seçti. Admin bir an sustu, sonra gereksiz mutlu oldu. Oyunda hata yok; Alperen'de küçük bir heyecan var.",
+    "default": "Mantıklı seçim. Ama Tekin ailesine girerken kapıda beklemeyi kabul edecek bir Alperen de var, bilgin olsun.",
     "optionalAudioId": "notification",
-    "context": "{player}, yanına kimi alıyordun?\n“{q9}”"
+    "context": "{player}, Tekin ailesine kimi götürecektin?\nSeçimin: '{q9}'"
   },
   "SCRIPT_OVERRIDE": {
-    "title": "Senaryo motoru",
-    "message": "Senarist “Sonunu böyle yazmamıştım” diyor. Haklı da.",
+    "title": "SENARİSTLER ACİL TOPLANDI",
+    "message": "Senaryo değişti: Bir bölüm boyunca kimse huzurlu olamayacak. Kevser oyuna devam ediyor, Alperen ise torpil dosyasını saklıyor.",
     "optionalAudioId": "error",
-    "context": "Meğer {admin} son sayfayı çoktan değiştirmiş. Bir de kimse fark etmez sanmış."
+    "context": "Bölüm sonu kararı: {admin} yine senaryoya karıştı. {player} isterse bu kararı da iptal edebilir."
   }
 }

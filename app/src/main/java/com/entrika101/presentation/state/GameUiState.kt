@@ -16,6 +16,7 @@ sealed interface GameUiState {
         val graded: Int,
         val rank: String,
         val audio: MediaAsset?,
+        val hasQuote: Boolean,
         val narration: String,
         val producerNote: String,
         val creditLines: List<String>

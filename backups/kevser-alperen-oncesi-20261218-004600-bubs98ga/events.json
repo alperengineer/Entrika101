@@ -1,0 +1,116 @@
+{
+  "TWITTER": {
+    "title": "#KıvılcımHocam",
+    "posts": [
+      "@kivilcimfc: Kıvılcım gözlüğünü çıkardı, ben oturduğum yerde toparlandım.",
+      "@diziisleri: Sofrada biri de “Hocam, zil çaldı” desin artık.",
+      "@yapimekibi: Daha az önce Şevket’le Ferhunde için “{q1}” diyorduk. Ne ara bu eve geldik?"
+    ],
+    "optionalAudioId": "notification",
+    "variants": {
+      "A": "@dizihukuku: Kıvılcım avukat olsa Fatih’in her “Bir açıklamam var” deyişinde itiraz ederdi.",
+      "B": "@terapikoltuğu: Kıvılcım psikolog olsa kendi ailesine randevu vermekten bize sıra gelmezdi.",
+      "C": "@kampusteyiz: Profesör dediniz de Kıvılcım’ın dersinde arka sırada konuşabilen var mı acaba?",
+      "D": "@okulzili: Bizim okulun müdürü de böyleydi. Koridorda görünce durup dururken özür dilerdik."
+    }
+  },
+  "VAR": {
+    "correct": "Bir daha baktık. Adapazarı demişsin zaten. Seni boşuna beklettik.",
+    "wrong": "Üç kere geri sardık, Fikret yine Adapazarı’na gitti. Admin de “Şu 5 puanı benden yazın” dedi.",
+    "optionalAudioId": "var_whistle"
+  },
+  "BREAKING_NEWS": {
+    "title": "TEKİN HABER",
+    "message": "Grupta 186 yeni mesaj var. Ali Rıza Bey gruptan çıktı. Hayriye Hanım geri ekledi.",
+    "optionalAudioId": "notification",
+    "chatTitle": "Tekin Ailesi ❤️",
+    "chat": [
+      {
+        "sender": "Hayriye Hanım",
+        "text": "Bu grubu kim kurdu şimdi?",
+        "time": "20:41"
+      },
+      {
+        "sender": "Ferhunde",
+        "text": "Ben anneciğim 😊",
+        "time": "20:41"
+      },
+      {
+        "sender": "{q5}",
+        "text": "Bir de şuna bakın.",
+        "attachmentLabel": "▧  Ekran görüntüsü",
+        "time": "20:42"
+      },
+      {
+        "sender": "Fikret",
+        "text": "Ben iki dakika çay koymaya gittim. Ne oldu yine?",
+        "time": "20:42"
+      },
+      {
+        "sender": "Ali Rıza Bey",
+        "text": "Hayriye, ben buradan nasıl çıkıyorum?",
+        "time": "20:43"
+      },
+      {
+        "text": "Ali Rıza Bey gruptan ayrıldı."
+      },
+      {
+        "text": "Hayriye Hanım, Ali Rıza Bey’i tekrar ekledi."
+      },
+      {
+        "sender": "Hayriye Hanım",
+        "text": "Yanlışlıkla çıktın bey, geri aldım seni.",
+        "time": "20:44"
+      }
+    ],
+    "variants": {
+      "A": "Herkes burada mı? Bir şey göstereceğim.",
+      "B": "Fikret, bir tek sen görüyorsun bunu, değil mi kızım?",
+      "C": "Necla, dur! Onu sana atacaktım.",
+      "D": "Ben görmedim sayayım dedim de siz de bir görün."
+    }
+  },
+  "AD_BREAK": {
+    "title": "FERHUNDOL",
+    "message": "“Bir tane aldım, Ferhunde hâlâ burada.”\nBu reklam da ürün de tamamen uydurma.",
+    "skipLabel": "Reklamı geç, aile dağılıyor.",
+    "optionalAudioId": "tv_static"
+  },
+  "FAMILY_COUNCIL": {
+    "title": "Olağanüstü aile meclisi",
+    "message": "Bir tek çayın tazelenmesine herkes evet dedi. Gerisini yine konuşamadık.",
+    "optionalAudioId": "notification"
+  },
+  "CALLBACK": {
+    "ifQ5A": "Ekran görüntüsünü Ferhunde’nin atacağını bilmiştin. Şimdi de sana “Aramızda kalsın” diyor. Bak sen şu işe.",
+    "default": "O ekran görüntüsü hâlâ grupta duruyor. Ferhunde de tutmuş sana sır veriyor. Ben olsam iki kere düşünürdüm.",
+    "optionalAudioId": "tv_static"
+  },
+  "ACHIEVEMENT": {
+    "title": "Ferhunde’ye Karşı Savunma Sanatları",
+    "message": "Çerçeveletip asarsın. Ferhunde sorarsa “Kursta verdiler” dersin.",
+    "optionalAudioId": "tada"
+  },
+  "BONUS": {
+    "points": 15,
+    "optionalAudioId": "cash_register"
+  },
+  "ADMIN_BONUS": {
+    "points": 50,
+    "message": "“İyi de bu 50 puanı niye verdin?”\n“Canım istedi. Bir itirazın mı var?”",
+    "optionalAudioId": "cash_register",
+    "context": "Bu da {player} için…\nİmza: {admin}"
+  },
+  "PERSONAL_CALLBACK": {
+    "ifQ9D": "İtiraf edeyim, şıkları yazarken içimden “İnşallah beni seçer” dedim. Şimdi de gülmemi saklayamıyorum.",
+    "default": "Mantıklı. Bir de dönerken bana anlatırsın artık, o evde bir günde neler oluyor merak ettim.",
+    "optionalAudioId": "notification",
+    "context": "{player}, yanına kimi alıyordun?\n“{q9}”"
+  },
+  "SCRIPT_OVERRIDE": {
+    "title": "Senaryo motoru",
+    "message": "Senarist “Sonunu böyle yazmamıştım” diyor. Haklı da.",
+    "optionalAudioId": "error",
+    "context": "Meğer {admin} son sayfayı çoktan değiştirmiş. Bir de kimse fark etmez sanmış."
+  }
+}
